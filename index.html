@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>To Peas</h1>
+        <a href="https://onepiece.fandom.com/ru/wiki/Заглавная_страница">Фандом</a>
+    </header>
+
+    <main>
+        <h1>TODO List для пиратов</h1>
+        <h2>Здесь можно оставлять задачи и следить за статусом их выполнения</h2>
+
+        <form>
+            <input type="text" id="taskTitle" placeholder="Задача...">
+            <button type="submit" id="taskCreate">Создать</button>
+
+            <div class="filter" id="filter">
+                <input type="text" id="filterInput" placeholder="Фильтер задач...">
+            </div>
+        </form>
+
+        <div class="filter"></div>
+        <div class="message" id="message"></div>
+
+        <div class="board">
+            <div class="column">
+                <div class="header-column">
+                    <h2>Нужно сделать</h2>
+                    <div class="task-count" id="todo-counter">0 Задач</div>
+                </div>
+                <div class="task-container" id="todo-container"></div>
+            </div>
+
+            <div class="column">
+                <div class="header-column">
+                    <h2>В процессе</h2>
+                    <div class="task-count" id="progress-counter">0 Задач</div>
+                </div>
+                <div class="task-container" id="progress-container"></div>
+            </div>
+
+            <div class="column">
+                <div class="header-column">
+                    <h2>На проверке</h2>
+                    <div class="task-count" id="review-counter">0 Задач</div>
+                </div>
+                <div class="task-container" id="review-container"></div>
+            </div>
+
+            <div class="column">
+                <div class="header-column">
+                    <h2>Готово</h2>
+                    <div class="task-count" id="done-counter">0 Задач</div>
+                </div>
+                <div class="task-container" id="done-container"></div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
